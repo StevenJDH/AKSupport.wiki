@@ -9,5 +9,5 @@ AKSupport is an automation tool that regularly checks for the current supported 
 <details>
 <summary><b>Answer</b></summary>
 
-The program was built using C# in Visual Studio 2019 using .NET 5.
+The program was built using C# in Visual Studio 2022 using .NET 6.
 </details>
